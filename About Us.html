@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Abaya Brand</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: brown;
+    background-color: peachpuff;
+}
+
+/* HERO SECTION WITH 2 IMAGES */
+.hero {
+    height: 90vh;
+    background: 
+        url('show room.jpg'),
+        url('OIP (3).jifi');
+    background-size: cover, cover;
+    background-position: center, center;
+    background-blend-mode: overlay;
+    position: relative;
+}
+
+/* Overlay */
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(216, 171, 171, 0.4);
+    pointer-events: none; /* IMPORTANT FIX */
+}
+
+/* TEXT */
+.hero-content {
+    position: absolute;
+    z-index: 2;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(165, 17, 17);
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* BUTTON */
+.btn {
+    background: linear-gradient(pink, brown, peachpuff);
+    color:papayawhip;
+    padding: 12px 25px;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    
+    background: linear-gradient(pink, brown, peachpuff);
+    color: peachpuff;
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px pink;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 10%;
+}
+
+.flex {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.flex img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.text {
+    width: 50%;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+}
+
+/* MISSION */
+.mission {
+    text-align: center;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.feature-box {
+    width: 30%;
+}
+
+.feature-box h3 {
+    color: rgb(116, 4, 4);
+}
+
+/* HOME BUTTON */
+.home-section {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.home-btn {
+    background: rgb(241, 166, 166);
+    color: brown;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background:rgb(234, 117, 117);
+    color: peachpuff;
+}
+
+/* FOOTER */
+.footer {
+    background: rgb(240, 216, 216);
+    color: rgb(138, 17, 17);
+    text-align: center;
+    padding: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Elegance in Modesty</h1>
+        <p>Timeless Arabic Abayas for Modern Women</p>
+        <button class="btn">Explore Collection</button>
+    </div>
+</section>
+
+<!-- OUR STORY -->
+<section class="section flex">
+    <img src="images 6.jpg" >
+    <div class="text">
+        <h2>Our Story</h2>
+        <p>We started with a vision to bring authentic Arabic abayas to modern fashion. Our designs reflect tradition, elegance, and comfort.</p>
+    </div>
+</section>
+
+<!-- MISSION -->
+<section class="section mission">
+    <h2>Our Mission</h2>
+    <p>To empower women with modest fashion that blends identity, confidence, and elegance.</p>
+</section>
+
+<!-- FEATURES -->
+<section class="section features">
+    <div class="feature-box">
+        <h3>Premium Fabric</h3>
+        <p>High quality and breathable material</p>
+    </div>
+    <div class="feature-box">
+        <h3>Elegant Design</h3>
+        <p>Inspired by Arabic fashion trends</p>
+    </div>
+    <div class="feature-box">
+        <h3>Comfort Fit</h3>
+        <p>Perfect for everyday wear</p>
+    </div>
+</section>
+
+<!-- CRAFTSMANSHIP -->
+<section class="section flex">
+    <div class="text">
+        <h2>Our Craftsmanship</h2>
+        <p>Each abaya is crafted with precision and care, ensuring quality and perfection in every detail.</p>
+    </div>
+    <img src="images (5).jpg" alt="" height="500px">
+</section>
+
+<!-- HOME BUTTON -->
+<section class="home-section">
+    <a href="Index.html" class="home-btn">Go to Home</a>
+</section>
+
+<!-- FOOTER -->
+<section class="footer">
+    <p>© 2026 Abaya Brand | Designed with Elegance</p>
+</section>
+
+</body>
+</html>
